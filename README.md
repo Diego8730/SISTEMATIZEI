@@ -17,6 +17,7 @@ para a minha primeira vaga como Desenvolvedor Júnior .NET.
    - `01-criar-banco.sql` — cria o banco, se ainda não existir
    - `02-criar-tabela-clientes.sql` — cria a tabela `CLIENTES`
    - `03-crud-clientes.sql` — exemplos de inserir, consultar, atualizar e apagar
+   - `04-consultas-treino-semana2.sql` — 10 consultas de treino: `ORDER BY`, `JOIN` entre `CLIENTES` e `PEDIDOS` e `GROUP BY` com `COUNT`, `SUM` e `AVG`
 
 ## Tecnologias
 
